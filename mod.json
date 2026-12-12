@@ -10,6 +10,5 @@
     "id": "yourname.my-keybinds",
     "name": "My Keybinds",
     "developer": "yourname",
-    "description": "Минимальная сборка мода под GD 2.209",
-    "dependencies": []
+    "description": "Минимальная сборка мода под GD 2.209"
 }
