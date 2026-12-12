@@ -14,7 +14,4 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
-      # ПРОВЕРИТЬ: имя action для сборки мода Geode и поддержку iOS в вашей версии
       - uses: geode-sdk/build-geode-mod@main
-        with:
-          platform: ios
