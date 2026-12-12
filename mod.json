@@ -10,12 +10,6 @@
     "id": "yourname.my-keybinds",
     "name": "My Keybinds",
     "developer": "yourname",
-    "description": "Пример мода с собственной клавишей (зависит от Custom Keybinds)",
-    "dependencies": [
-        {
-            "id": "geode.custom-keybinds",
-            "version": ">=1.0.0",
-            "importance": "required"
-        }
-    ]
+    "description": "Минимальная сборка мода под GD 2.209",
+    "dependencies": []
 }
